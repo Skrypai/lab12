@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LR11</title>
+    <link rel="stylesheet" href="style12.css">
+	<script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script src="script12.js" defer></script>
+</head>
+<body>
+<main class="page-wrapper">
+    <aside class="difficulty-panel">
+      <h3 class="difficulty-title">Рівень складності</h3>
+      <label class="radio-label">
+        <input type="radio" name="difficulty" value="beginner" checked>
+        Початковий
+      </label>
+      <label class="radio-label">
+        <input type="radio" name="difficulty" value="intermediate">
+        Середній
+      </label>
+      <label class="radio-label">
+        <input type="radio" name="difficulty" value="advanced">
+        Високий
+      </label>
+    </aside>
+    <section class="app-container">
+      <div id="word-card" class="card" title="Натисніть на картку для перевірки">
+        <span id="word-text">always</span>
+      </div>
+      <div class="navigation">
+        <button id="prev-btn" class="nav-btn" aria-label="Попереднє слово">&larr;</button>
+        <span id="step-counter" class="step-text">1/10</span>
+        <button id="next-btn" class="nav-btn" aria-label="Наступне слово">&rarr;</button>
+      </div>
+      <div class="input-group">
+        <input type="text" id="translation-input" placeholder="Введіть переклад..." autocomplete="off">
+        <p id="error-msg" class="error-text"></p>
+      </div>
+      <div class="stats-section">
+        <h2 class="stats-title">Статистика</h2>
+        <div class="stats-row">
+          <div class="stat-box correct">
+            <span>Вірно</span>
+            <strong id="correct-count">0</strong>
+          </div>
+          <div class="stat-box wrong">
+            <span>Невірно</span>
+            <strong id="wrong-count">0</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="result-modal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <h2>Тестування завершено!</h2>
+      <p id="modal-difficulty" class="modal-info"></p>
+      <p id="modal-score" class="modal-info"></p>
+      <p id="modal-level" class="modal-level"></p>
+      <button id="restart-btn" class="btn-restart">Пройти ще раз</button>
+    </div>
+  </div>
+</body>
+</html>
